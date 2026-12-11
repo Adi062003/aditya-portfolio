@@ -237,64 +237,82 @@ function App() {
       </section>
 
       {/* PROJECTS SECTION */}
-      <section className="projects section" id="projects">
+     
+<section className="projects section" id="projects">
 
-        <div className="section-heading">
-          <p>WHAT I HAVE BUILT</p>
-          <h2>My <span>Projects</span></h2>
-        </div>
+  <div className="section-heading">
+    <p>WHAT I HAVE BUILT</p>
+    <h2>My <span>Projects</span></h2>
+  </div>
 
-        <div className="projects-grid">
+  <div className="projects-grid">
 
-          <div className="project-card">
-            <div className="project-icon">
-              <FaLaptopCode />
-            </div>
+    {/* PROJECT 1 - ATTENDIFY */}
+    <div className="project-card">
+      <div className="project-icon">
+        <FaLaptopCode />
+      </div>
 
-            <h3>Attendify - Smart Attendance System</h3>
+      <h3>Attendify - AI-Powered Attendance Tracking Platform</h3>
 
-            <p>
-              An AI-powered attendance management application
-              featuring facial recognition, liveness detection
-              and secure authentication.
-            </p>
+      <p>
+        A full-stack AI-powered attendance tracking platform
+        featuring facial recognition, liveness detection,
+        secure JWT authentication and attendance analytics.
+      </p>
 
-            <div className="project-tags">
-              <span>React.js</span>
-              <span>Node.js</span>
-              <span>MongoDB</span>
-            </div>
-            <a
-  href="https://github.com/Adi062003/Attend-AI-Smart-Attendance-System"
-  target="_blank"
-  rel="noreferrer"
-  className="project-link"
->
-  <FaGithub /> View on GitHub
-</a>
-          </div>
+      <div className="project-tags">
+        <span>React</span>
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>MongoDB</span>
+        <span>JWT</span>
+      </div>
 
-          <div className="project-card">
-            <div className="project-icon">
-              <FaCode />
-            </div>
+      <a
+        href="https://github.com/Adi062003/Attend-AI-Smart-Attendance-System"
+        target="_blank"
+        rel="noreferrer"
+        className="project-link"
+      >
+        <FaGithub /> View on GitHub
+      </a>
+    </div>
 
-            <h3>Blood Bank Management System</h3>
+    {/* PROJECT 2 - HELP DESK */}
+    <div className="project-card">
+      <div className="project-icon">
+        <FaCode />
+      </div>
 
-            <p>
-              A database-driven application designed to manage
-              blood donor information and blood bank records.
-            </p>
+      <h3>Help Desk Management System</h3>
 
-            <div className="project-tags">
-              <span>Python</span>
-              <span>MySQL</span>
-            </div>
-          </div>
+      <p>
+        A desktop-based ticketing application developed
+        to manage support requests with ticket creation,
+        priority routing, status updates and admin controls.
+      </p>
 
-        </div>
+      <div className="project-tags">
+        <span>Java</span>
+        <span>Java Swing</span>
+        <span>JDBC</span>
+        <span>MySQL</span>
+        <span>OOP</span>
+      </div>
 
-      </section>
+      <a
+        href="#"
+        className="project-link"
+      >
+        <FaGithub /> View on GitHub
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
 
       {/* CERTIFICATES SECTION */}
       <section className="certificates section" id="certificates">
