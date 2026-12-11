@@ -329,7 +329,7 @@ function App() {
           Feel free to reach out.
         </p>
 
-        <a href="mailto:your-email@example.com" className="primary-btn">
+        <a href="mailto:dhanrajaditya544@gmail.com" className="primary-btn">
           <FaEnvelope /> Contact Me
         </a>
 
